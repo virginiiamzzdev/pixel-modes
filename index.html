@@ -26,7 +26,12 @@
 'use strict';
 // CONFIGURACIÓN DE PUBLICACIÓN: repo público OWNER/REPO. Se detecta automáticamente en GitHub Pages de proyecto.
 // Deja released:false hasta tener una APK release firmada realmente publicada en Releases.
-const CONFIG = { repository: '', version: '1.2.0', released: false, assetName: '' };
+const CONFIG = {
+    repository: 'virginiiamzzdev/pixel-modes',
+    version: '1.2.0',
+    released: true,
+    assetName: 'PixelModes.apk'
+};
 const $ = id => document.getElementById(id);
 const match = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
 const pathRepo = location.pathname.split('/').filter(Boolean)[0];
